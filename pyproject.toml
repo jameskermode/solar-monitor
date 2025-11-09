@@ -1,0 +1,19 @@
+[project]
+name = "solar-monitor"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "epd-library>=0.2.3",
+    "foxesscloud>=2.8.8",
+    "matplotlib<3.10",
+    "numpy>=2.3.3",
+    "pillow>=11.3.0",
+    "requests>=2.32.5",
+    "setuptools>=80.9.0",
+    "waveshare-epd",
+]
+
+[tool.uv.sources]
+waveshare-epd = { path = "../e-Paper-Fox/e-Paper/RaspberryPi_JetsonNano/python" }
